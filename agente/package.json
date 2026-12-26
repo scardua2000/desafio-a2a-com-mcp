@@ -1,0 +1,13 @@
+{
+  "name": "agente",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Agente A2A da Central de Salas (host MCP por dentro, servidor A2A por fora)",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  }
+}
